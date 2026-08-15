@@ -20,7 +20,7 @@ Review・Merge
 
 このページでは、それぞれのチェックと、`Failed` になった場合の対応方法を説明します。
 
----
+
 
 ## Commit時のpre-commit
 
@@ -56,7 +56,7 @@ Prettier (Frontend).............................................Passed
 git push origin <ブランチ名>
 ```
 
----
+
 
 ### Failedになった場合
 
@@ -118,7 +118,7 @@ git commit -m "変更内容"
 > [!WARNING]
 > `git commit --no-verify` を使用するとpre-commitをスキップできますが、通常の開発では使用しないでください。
 
----
+
 
 ## Pull Request時のStatus Check
 
@@ -144,7 +144,7 @@ Frontendに変更がある場合、以下の3つを確認します。
 
 となっている場合は、TypeScriptの型チェックに問題があります。
 
----
+
 
 ## Status CheckがFailedになった場合
 
@@ -178,7 +178,7 @@ git push
 Status Check再実行
 ```
 
----
+
 
 ## WarningとError
 
@@ -229,7 +229,7 @@ npm run build
 
 大きな変更を行った場合などは、Push前に確認しておくとエラーに早く気づくことができます。
 
----
+
 
 ## Frontendを変更していない場合
 
@@ -243,7 +243,7 @@ No Frontend changes found.
 
 として正常終了します。
 
----
+
 
 ## 困ったとき
 
@@ -273,7 +273,7 @@ git diff --cached
 - 表示されたエラーメッセージ
 - FailedになったCheck
 
----
+
 
 ## まとめ
 
